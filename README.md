@@ -431,6 +431,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [AIVA](https://www.aiva.ai/) - AI-based music generation assistant. Choose from 250+ styles.
 - [Suno AI](https://suno.com/) - Anyone can make great music. No instrument needed, just imagination. From your mind to music.
 - [Udio](https://www.udio.com/) - Discover, create, and share music with the world.
+- [2026 AI Audio Provenance & OBS False-Positive Benchmark](https://github.com/VoxErase/ai-audio-provenance-benchmark-2026) - Open CC-BY-4.0 120-clip dataset and zero-dependency MIT Python CLI inspecting C2PA JUMBF headers, 16 kHz Nyquist shelves, ITU-R BS.1770-4 LUFS, and Audible ACX gates. #opensource
 
 ## Other
 
